@@ -1,0 +1,12 @@
+{
+  "productos": [
+    { "nombre": "Sopas", "precio": 200.00, "categoria": "Comidas" },
+    { "nombre": "Azados", "precio": 150.00, "categoria": "Comidas" },
+
+    { "nombre": "Refresco", "precio": 50.00, "categoria": "Bebidas" },
+    { "nombre": "Jugo Natural", "precio": 30.50, "categoria": "Bebidas" },
+
+    { "nombre": "Helado", "precio": 80.00, "categoria": "Postres" },
+    { "nombre": "Brownies", "precio": 60.50, "categoria": "Postres" }
+  ]
+}
